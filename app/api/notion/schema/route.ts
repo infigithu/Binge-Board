@@ -1,0 +1,2 @@
+import {NextResponse} from 'next/server';import {getDatabase,getDataSourceId,notionEnabled} from '@/lib/notion';
+export async function GET(){try{if(!notionEnabled())return NextResponse.json({live:false});const db=await getDatabase(process.env.NOTION_DATABASE_ID!);return NextResponse.json({live:true,database:db,dataSourceId:await getDataSourceId(process.env.NOTION_DATABASE_ID!)})}catch(e:any){return NextResponse.json({error:e.message},{status:500})}}

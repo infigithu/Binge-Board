@@ -1,0 +1,1 @@
+import {NextResponse} from 'next/server';import {getMCU} from '@/lib/notion';export async function GET(){try{if(!process.env.NOTION_MCU_DATABASE_ID)return NextResponse.json({live:false,items:[]});return NextResponse.json({live:true,items:await getMCU()})}catch(e:any){return NextResponse.json({live:false,items:[],error:e.message})}}

@@ -1,0 +1,2 @@
+import {Plus} from 'lucide-react';
+export function Topbar({title,subtitle,onAdd}:{title:string;subtitle?:string;onAdd?:()=>void}){return <div className="topbar"><div><div className="eyebrow">BINGE BOARD / PERSONAL ENTERTAINMENT</div><h1 className="title">{title}</h1>{subtitle&&<div className="muted">{subtitle}</div>}</div>{onAdd&&<button className="btn primary" onClick={onAdd}><Plus size={16}/> Add</button>}</div>}
