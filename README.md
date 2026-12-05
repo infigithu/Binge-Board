@@ -9,8 +9,8 @@ Most tracking apps lock your history inside their own service. Binge Board keeps
 ## Try it in 30 seconds (no accounts needed)
 
 ```bash
-git clone https://github.com/<your-username>/binge-board.git
-cd binge-board
+git clone https://github.com/infigithu/Binge-Board.git
+cd Binge-Board
 npm install
 npm run dev
 ```
